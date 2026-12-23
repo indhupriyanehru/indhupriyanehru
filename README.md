@@ -2,7 +2,7 @@
 
 Computer Science graduate and IT professional returning to technology, building practical skills in data analytics, reporting, and business intelligence.
 
-I combine previous IT experience in application and production support with hands-on projects using Python, Excel, and SQL.
+I combine previous IT experience in application and production support with hands-on projects using Python, Excel, Power BI and SQL.
 
 ## 🛠️ Technical Skills
 
@@ -26,7 +26,15 @@ I combine previous IT experience in application and production support with hand
 - PivotTables and PivotCharts
 - KPI calculations and aggregate analysis
 - Sales dashboards and reporting
-- Power BI and Tableau — developing skills through hands-on learning
+  
+### **Power BI**
+  - Interactive dashboard development and report design
+  - KPI cards and performance metrics
+  - Data visualization using bar, column, line, and donut charts
+  - Revenue trend and sales performance analysis
+  - Interactive slicers and filters
+  - Data cleaning and transformation using Power Query
+  - Dashboard formatting, layout, and visual presentation.
 
 ### Previous IT Experience
 - Interwoven TeamSite CMS
@@ -62,6 +70,19 @@ I combine previous IT experience in application and production support with hand
 - Practiced data analysis and visualization techniques.
 
 🔗 **GitHub:** [View my repositories](https://github.com/indhupriyanehru)
+
+### 3.🎬 Movie Ticket Sales Analysis — Power BI
+
+**Technologies:** Microsoft Power BI, Power Query, Microsoft Excel
+
+- Developed an interactive dashboard to analyze movie ticket sales and revenue performance.
+- Created KPI cards to display tickets sold, concession revenue, and total revenue.
+- Visualized revenue trends using charts and graphs.
+- Analyzed theatre performance and top 10 movies by revenue.
+- Explored sales patterns by time slot, sales channel, and movie genre.
+- Added interactive slicers to filter dashboard data and improve report usability.
+
+🔗 **Repository:** [Movie Ticket Sales Analysis]
 
 ## 🎯 Career Interests
 
