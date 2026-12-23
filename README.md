@@ -58,7 +58,6 @@ I combine previous IT experience in application and production support with hand
 - Analyzed sales by store location, clothing category, month, and payment method.
 - Created PivotTables, charts, and a sales dashboard to communicate business insights.
 
-🔗 **Repository:** [Excel Retail Sales Analysis](https://github.com/indhupriyanehru/excel-retail-sales-analysis)
 
 ### 2. Student Performance Analysis — Python
 
@@ -69,7 +68,6 @@ I combine previous IT experience in application and production support with hand
 - Created charts to visualize subject-wise results.
 - Practiced data analysis and visualization techniques.
 
-🔗 **GitHub:** [View my repositories](https://github.com/indhupriyanehru)
 
 ### 3.🎬 Movie Ticket Sales Analysis — Power BI
 
@@ -82,7 +80,6 @@ I combine previous IT experience in application and production support with hand
 - Explored sales patterns by time slot, sales channel, and movie genre.
 - Added interactive slicers to filter dashboard data and improve report usability.
 
-🔗 **Repository:** [Movie Ticket Sales Analysis]
 
 ## 🎯 Career Interests
 
